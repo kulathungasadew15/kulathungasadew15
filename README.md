@@ -108,7 +108,9 @@ Hi, I’m Sadew Kulathunga, a BSc (Hons) in Information Technology undergraduate
 
 #### 🌐 Web Development Projects
 
-- **[🥥 S&S Coco Web Prototype](https://github.com/kulathungasadew15/ss-coco-web-prototype)** ([Live Preview](https://sscocovercel.vercel.app/)) — A responsive B2B landing page and digital storefront concept created as my first-ever web development project for S&S Oil Distributors[cite: 1]. Built using HTML5 and CSS to showcase wholesale coconut oil products and flexible bulk supply options[cite: 1].
+- **[🥥 Balangoda Edible Oil Enterprises (BEO) Wholesale Portal](https://github.com/kulathungasadew15/beo-wholesale-portal)** ([Live website](https://balangodaoils.vercel.app/)) — I built my first website to help wholesale buyers compare five edible oils and request bulk quotes by phone or WhatsApp.
+
+- **[📦 Balangoda Team ERP 3.1](https://github.com/kulathungasadew15/beo-wholesale-portal/tree/main/ERP3)** ([Staff sign-in](https://balangodaoils.vercel.app/ERP3/)) — I built this app for the BEO team to track stock, update selling prices, issue invoices, and manage deliveries in English and Sinhala.
 
 ---
 
