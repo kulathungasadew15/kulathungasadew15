@@ -19,16 +19,35 @@ Hi, I’m Sadew Kulathunga, a BSc (Hons) in Information Technology undergraduate
 **🚀 Goal:** To become a versatile IT professional who builds reliable software and uses technology to solve real-world problems.
 ---
 
+
 ## 🛠️ Languages & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,php,html,css" height="30" alt="Python, Java, C++, JavaScript, PHP, HTML and CSS" />
-  <img src="https://skills.syvixor.com/api/icons?i=cisco&amp;radius=60" height="30" alt="Cisco Packet Tracer" />
-  <img src="https://skillicons.dev/icons?i=arduino,mysql,supabase,vercel" height="30" alt="Arduino, MySQL, Supabase and Vercel" />
-  <img src="https://skills.syvixor.com/api/icons?i=xampp&amp;radius=60" height="30" alt="XAMPP" />
-  <img src="https://skillicons.dev/icons?i=git,vscode,idea,eclipse,windows" height="30" alt="Git, VS Code, IntelliJ IDEA, Eclipse IDE and Windows" />
-  <img src="https://skills.syvixor.com/api/icons?i=figma,canva,photoshop,illustrator,lightroom&amp;radius=60" height="30" alt="Figma, Canva, Photoshop, Illustrator and Lightroom" />
+  <img src="https://skillicons.dev/icons?i=python" height="30" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=java" height="30" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="30" alt="C++" />
+  <img src="https://skillicons.dev/icons?i=js" height="30" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=php" height="30" alt="PHP" />
+  <img src="https://skillicons.dev/icons?i=html" height="30" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" height="30" alt="CSS" />
+  <img src="https://skills.syvixor.com/api/icons?i=cisco&radius=60" height="30" alt="Cisco" />
+  <img src="https://skillicons.dev/icons?i=arduino" height="30" alt="Arduino" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="30" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=supabase" height="30" alt="Supabase" />
+  <img src="https://skillicons.dev/icons?i=vercel" height="30" alt="Vercel" />
+  <img src="https://skills.syvixor.com/api/icons?i=xampp&radius=60" height="30" alt="XAMPP" />
+  <img src="https://skillicons.dev/icons?i=git" height="30" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="30" alt="VS Code" />
+  <img src="https://skillicons.dev/icons?i=idea" height="30" alt="IntelliJ IDEA" />
+  <img src="https://skillicons.dev/icons?i=eclipse" height="30" alt="Eclipse" />
+  <img src="https://skillicons.dev/icons?i=windows" height="30" alt="Windows" />
+  <img src="https://skills.syvixor.com/api/icons?i=figma&radius=60" height="30" alt="Figma" />
+  <img src="https://skills.syvixor.com/api/icons?i=canva&radius=60" height="30" alt="Canva" />
+  <img src="https://skills.syvixor.com/api/icons?i=photoshop&radius=60" height="30" alt="Photoshop" />
+  <img src="https://skills.syvixor.com/api/icons?i=illustrator&radius=60" height="30" alt="Illustrator" />
+  <img src="https://skills.syvixor.com/api/icons?i=lightroom&radius=60" height="30" alt="Lightroom" />
 </p>
+
 
 ---
 
