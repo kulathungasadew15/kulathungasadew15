@@ -17,6 +17,7 @@ Hi, I’m Sadew Kulathunga, a BSc (Hons) in Information Technology undergraduate
 **⚙️ Skills:** Python, Java, PHP, HTML, CSS, MySQL, Git, and hands-on experience with Arduino and ESP32 projects.
 
 **🚀 Goal:** To become a versatile IT professional who builds reliable software and uses technology to solve real-world problems.
+
 ---
 
 
@@ -54,36 +55,27 @@ Hi, I’m Sadew Kulathunga, a BSc (Hons) in Information Technology undergraduate
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://github.com/kulathungasadew15">
-    <img
-      src="https://github-readme-stats.shion.dev/api?username=kulathungasadew15&amp;bg_color=25%2C0F172A%2C111827&amp;title_color=7DD3FC&amp;text_color=CBD5E1&amp;border_color=26334D&amp;border_radius=14&amp;card_width=350&amp;disable_animations=true&amp;show_icons=true&amp;icon_color=A78BFA&amp;hide_rank=true&amp;line_height=28&amp;custom_title=GitHub+Overview&amp;text_bold=false"
+  <a href="https://github.com/kulathungasadew15"><img
+      src="https://github-stats-extended.vercel.app/api?username=kulathungasadew15&amp;bg_color=25%2C0F172A%2C111827&amp;title_color=7DD3FC&amp;text_color=CBD5E1&amp;border_color=26334D&amp;border_radius=14&amp;card_width=350&amp;disable_animations=true&amp;show_icons=true&amp;icon_color=A78BFA&amp;hide_rank=true&amp;line_height=28&amp;custom_title=GitHub+Overview&amp;text_bold=false"
       width="350"
       alt="Sadew's GitHub overview"
-    />
-  </a>
-  <a href="https://github.com/kulathungasadew15?tab=repositories">
-    <img
-      src="https://github-readme-stats.shion.dev/api/top-langs?username=kulathungasadew15&amp;bg_color=25%2C0F172A%2C111827&amp;title_color=7DD3FC&amp;text_color=CBD5E1&amp;border_color=26334D&amp;border_radius=14&amp;card_width=300&amp;disable_animations=true&amp;layout=donut&amp;langs_count=5&amp;custom_title=Language+Breakdown"
+    /></a>
+  <a href="https://github.com/kulathungasadew15?tab=repositories"><img
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=kulathungasadew15&amp;bg_color=25%2C0F172A%2C111827&amp;title_color=7DD3FC&amp;text_color=CBD5E1&amp;border_color=26334D&amp;border_radius=14&amp;card_width=300&amp;disable_animations=true&amp;layout=donut&amp;langs_count=5&amp;custom_title=Language+Breakdown"
       width="350"
       alt="Language breakdown across Sadew's public repositories"
-    />
-  </a>
+    /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kulathungasadew15">
-    <picture>
-      <source
+  <a href="https://github.com/kulathungasadew15"><picture><source
         media="(max-width: 600px)"
         srcset="https://streak-stats.demolab.com/?user=kulathungasadew15&amp;background=0F172A&amp;border=26334D&amp;stroke=26334D&amp;ring=38BDF8&amp;fire=A78BFA&amp;currStreakNum=F8FAFC&amp;sideNums=7DD3FC&amp;currStreakLabel=7DD3FC&amp;sideLabels=CBD5E1&amp;dates=94A3B8&amp;border_radius=14&amp;card_width=350&amp;card_height=190&amp;disable_animations=true&amp;timezone=Asia%2FColombo"
-      />
-      <img
+      /><img
         src="https://streak-stats.demolab.com/?user=kulathungasadew15&amp;background=0F172A&amp;border=26334D&amp;stroke=26334D&amp;ring=38BDF8&amp;fire=A78BFA&amp;currStreakNum=F8FAFC&amp;sideNums=7DD3FC&amp;currStreakLabel=7DD3FC&amp;sideLabels=CBD5E1&amp;dates=94A3B8&amp;border_radius=14&amp;card_width=710&amp;card_height=190&amp;disable_animations=true&amp;timezone=Asia%2FColombo"
         width="710"
         alt="Sadew's total contributions, current streak and longest streak"
-      />
-    </picture>
-  </a>
+      /></picture></a>
 </p>
 
 
